@@ -5,11 +5,21 @@ public class Person  implements Comparable<Person>{
 
     private String name;
     private int edad;
+    private int cedula;
     
     public Person(String name, int edad) {
         this.name = name;
         this.edad = edad;
     }
+
+    
+    public Person(String name, int edad, int cedula) {
+        this.name = name;
+        this.edad = edad;
+        this.cedula = cedula;
+    }
+
+
     public String getName() {
         return name;
     }
@@ -33,5 +43,15 @@ public class Person  implements Comparable<Person>{
             return comN;
         int comE = Integer.compare(this.edad, o.getEdad());
             return comE;
+    }
+
+
+    public int getCedula() {
+        return cedula;
+    }
+
+
+    public void setCedula(int cedula) {
+        this.cedula = cedula;
     }
 }

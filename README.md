@@ -1,18 +1,26 @@
-## Getting Started
+# Práctica: Estructuras No Lineales - 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Autor
+- Nombre: Jose Avecillas
+- Carrera/Curso: [Nombre del materia]
 
-## Folder Structure
 
-The workspace contains two folders by default, where:
+##  Colecciones, sets y maquinas  - 19/1/2026
+- Práctica: Colecciones/Ejercicios de mapas
+- Fecha: [2026-01-19]
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Descripción
+Esta practica es sobre sets, maps y varios ejemplos de como funcionan, pero el readme hecho el dia de hoy 19-01-2026 solo mostrara evidencias de lo pedido con relacion a los ejercicios de mapas
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Evidencias
+### Captura 1
+- Archivo: ![alt text](assets/Ejercicio-1.png)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+### Captura 2 
+- Archivo: ![alt text](assets/Ejercicio-2.png)
 
-## Dependency Management
+### Captura 3
+- Archivo: ![alt text](assets/Ejercicio-3.png)
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### Captura 4 
+- Archivo: ![alt text](assets/Ejercicio-4.png)

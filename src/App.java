@@ -1,17 +1,86 @@
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 import controllers.MaquinaController;
 import models.Maquina;
 import models.Node;
 import models.Person;
+import structures.Maps.EjerciciosMapas;
+import structures.Maps.Maps;
 import structures.Sets.Sets;
 
 public class App {
     public static void main(String[] args) throws Exception {
         System.out.println("Hello, World!");
+        System.out.println("Nombre: Jose Avecillas");
+        //runMaps();
+        //runSets();
+        //runMaquina();
 
+        runEjercicios();
+    }
+
+    private static void runEjercicios() {
+        EjerciciosMapas ejercicios = new EjerciciosMapas();
+        List<Integer> list = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+            22, 23, 24, 25, 26, 27, 28, 29, 30, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 1, 2, 3, 4, 5, 6, 7, 8, 9,
+            10, 18, 19, 20, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20);
+        Map<Integer, Integer> resultadoEj1 = ejercicios.contarDuplicados(list);
+        System.out.println(resultadoEj1);
+        System.out.println("--------- EJERCICIO 2-------------");
+        List<Integer> list2 = Arrays.asList(4, 5, 1, 2, 5, 4, 3, 2, 1, 6,
+            7, 3, 8, 9, 6, 7, 10
+        );
+        int resultadoEj2 = ejercicios.primerElementoNoRepetido(list2);
+        System.out.println(resultadoEj2);
+        System.out.println("----------------- EJERCICIO 3 -----------------------");
+        List<String[]> entradas = List.of(
+        new String[]{"Ana", "80"},
+        new String[]{"Luis", "90"},
+        new String[]{"Carlos", "70"},
+        new String[]{"Ana", "85"},
+        new String[]{"Sofia", "95"},
+        new String[]{"Luis", "88"},
+        new String[]{"Pedro", "60"},
+        new String[]{"Maria", "75"}
+        );
+        Map<String, Integer> resultadoEj3 = ejercicios.contarRanking(entradas);
+        System.out.println(resultadoEj3);
+        System.out.println("---------------------- EJERCICIO 4 ------------------");
+        Map<String, Integer> datos = new HashMap<>();
+        datos.put("Computacion-Ana", 85);
+        datos.put("Computacion-Luis", 92);
+        datos.put("Electronica-Carlos", 78);
+        datos.put("Electronica-Maria", 88);
+        datos.put("Computacion-Pedro", 90);
+        datos.put("Mecanica-Juan", 80);
+        datos.put("Mecanica-Sofia", 95);
+        Map<String, Integer> resultadoEj4 = ejercicios.maximoGrupo(datos);
+        System.out.println(resultadoEj4);
+    }
+
+    private static void runMaps() {
+        Maps mapsClase = new Maps();
+        Map<String, Integer>  hashmap = mapsClase.construirHashMap();
+        System.out.println(hashmap);
+
+        Map<String, Integer> linkedHashMap = mapsClase.construirLinkedHashMap();
+        System.out.println(linkedHashMap);
+
+        Map<String, Integer> treeMap = mapsClase.construirTreeMap();
+        System.out.println(treeMap);
+
+        Map<Person, Integer> treeMapPerson = mapsClase.construirTreeMapPersons();
+        System.err.println(treeMap);
+        mapsClase.printFilter(treeMapPerson);        
+        
+       
+    }
+
+    private static void runSets() {
         Sets setsClase = new Sets();
         Set<String> hashset = setsClase.construirHashSet();
 
@@ -46,8 +115,6 @@ public class App {
 
         Set<Person> treePersons = setsClase.personsTreeSet();
         System.out.println(treePersons);
-
-        runMaquina();
     }
 
     private static void runMaquina() {
